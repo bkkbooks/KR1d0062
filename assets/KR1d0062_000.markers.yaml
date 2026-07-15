@@ -30,6 +30,7 @@ markers:
   - {type: punctuation, offset: 13, content: (, id: KR1d0062_krp_000-bkkpn4}
   - {type: punctuation, offset: 14, content: /, id: KR1d0062_krp_000-bkkpn5}
   - {type: punctuation, offset: 14, content: ), id: KR1d0062_krp_000-bkkpn6}
+  - {type: substitution, offset: 24, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: 'kr:newline', offset: 30, content: '
 
       ', id: KR1d0062_krp_000-bkkkrnewl4}
@@ -69,6 +70,7 @@ markers:
       ', id: KR1d0062_krp_000-bkkkrnewl11}
   - {type: line-break, offset: 132, content: '', id: KR1d0062_WYG_000-1b03}
   - {type: indent, offset: 132, content: 　　　　, id: KR1d0062_krp_000-bkkind11}
+  - {type: substitution, offset: 143, original: 夘, replacement: 卯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16268}}
   - {type: 'kr:newline', offset: 149, content: '
 
       ', id: KR1d0062_krp_000-bkkkrnewl12}
@@ -233,6 +235,7 @@ markers:
   - {type: line-break, offset: 518, content: '', id: KR1d0062_WYG_000-4a03}
   - {type: indent, offset: 518, content: 　　　　　　　　　　　　, id: KR1d0062_krp_000-bkkind41}
   - {type: indent, offset: 519, content: 　, id: KR1d0062_krp_000-bkkind42}
+  - {type: substitution, offset: 519, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: indent, offset: 522, content: 　, id: KR1d0062_krp_000-bkkind43}
   - {type: 'kr:newline', offset: 523, content: '
 
@@ -1024,4 +1027,4 @@ markers:
 
       ', id: KR1d0062_krp_000-bkkkrnewl205}
   back: []
-hash: sha256:0e9196643799802df44c45cd2ee2be76b799f43f4edfa7e0f7e15962ba68ec62
+hash: sha256:f1abc537a7c9a9cc8c0a1a41f577f67fdb2227f37029fa1e129bd3964bc901e4
